@@ -1,0 +1,22 @@
+artifact_path: file:G:/Georgi/simple_ml_streamlit_app/mlruns/1/models/m-2fbd4f541a8044a9bd9cc2518d82bc76/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+mlflow_version: 3.8.1
+model_id: m-2fbd4f541a8044a9bd9cc2518d82bc76
+model_size_bytes: 9112
+model_uuid: m-2fbd4f541a8044a9bd9cc2518d82bc76
+prompts: null
+run_id: 54301c29dab94b35a1e722e15f9145ff
+utc_time_created: '2025-12-27 01:44:37.471673'
